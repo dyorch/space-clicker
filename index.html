@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#05070f" />
+    <meta
+      name="description"
+      content="Space Clicker — an incremental clicker game. Mine stardust, build a fleet of generators, unlock achievements and reach 1,000,000."
+    />
+    <meta property="og:title" content="Space Clicker" />
+    <meta
+      property="og:description"
+      content="Mine stardust, build a fleet, unlock achievements — reach 1,000,000 stardust."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://space-clicker.dyorch.com" />
+    <link rel="canonical" href="https://space-clicker.dyorch.com" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Space Clicker</title>
+    <style>
+      /* Painted before any JS loads — avoids a white flash on dark theme */
+      html {
+        background: #05070f;
+        color-scheme: dark;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

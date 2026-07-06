@@ -1,0 +1,16 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+
+# Wrangler
+.wrangler
+
+# Logs
+npm-debug.log*
+*.log
+
+# Editor / OS
+.DS_Store
+*.local

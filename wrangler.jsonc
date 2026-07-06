@@ -1,0 +1,16 @@
+// Cloudflare Workers config — assets-only Worker (no server code).
+// Deploy: npm run deploy  (requires `npx wrangler login` once)
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "space-clicker",
+  "compatibility_date": "2026-07-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  },
+  // Custom Domain: on deploy, Cloudflare creates the DNS record + certificate
+  // automatically (the dyorch.com zone must be on the same account).
+  "routes": [{ "pattern": "space-clicker.dyorch.com", "custom_domain": true }],
+  // Single canonical URL — no duplicate on <name>.workers.dev.
+  "workers_dev": false
+}

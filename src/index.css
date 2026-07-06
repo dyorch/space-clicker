@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  /* Space palette */
+  --color-space-950: #05070f;
+  --color-space-900: #0a0f1e;
+  --color-space-800: #111a30;
+  --color-space-700: #1b2745;
+  --color-space-600: #2a3a63;
+  --color-nebula-600: #4f46e5;
+  --color-nebula-500: #6366f1;
+  --color-nebula-400: #818cf8;
+  --color-nebula-300: #a5b4fc;
+  --color-star-300: #fde68a;
+  --color-star-400: #fbbf24;
+  --color-star-500: #f59e0b;
+
+  --animate-toast-in: toast-in 0.25s ease-out;
+  --animate-pop: pop 0.35s ease-out;
+  --animate-pulse-slow: pulse-slow 3.5s ease-in-out infinite;
+  --animate-float: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse-slow {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: var(--color-space-950);
+  color: var(--color-slate-200, #e2e8f0);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+/* The planet button press feedback */
+.planet-btn {
+  transition: transform 60ms ease-out;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.planet-btn:active {
+  transform: scale(0.955);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .planet-btn,
+  .planet-btn:active {
+    transition: none;
+    transform: none;
+  }
+}
